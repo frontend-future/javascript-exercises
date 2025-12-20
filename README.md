@@ -6,9 +6,12 @@ A collection of JavaScript practice exercises with automated tests using Jest.
 
 Before you begin, make sure you have the following installed on your computer:
 
-- **Node.js** (version 14 or higher)
-  - Download from [nodejs.org](https://nodejs.org/)
-  - To check if you have it installed, run: `node --version`
+- **Node.js** (use Node 20 LTS)
+  - If you use nvm:
+    - Install: `nvm install 20`
+    - Use: `nvm use 20`
+    - Check: `node --version`
+  - Or download from [nodejs.org](https://nodejs.org/)
 - **npm** (comes with Node.js)
   - To check if you have it installed, run: `npm --version`
 
